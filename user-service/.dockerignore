@@ -1,0 +1,7 @@
+﻿.secrets/
+**/.secrets/
+.git/
+*.bak
+*.backup*
+target/*
+!target/user-service-0.0.1-SNAPSHOT.jar
